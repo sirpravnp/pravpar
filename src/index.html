@@ -7,28 +7,28 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&display=swap">
 <link rel="stylesheet" href="style.css"></head>
 <body><main>
-<header><a class="name" href="./">Praveen Parthasarathy</a><input id="theme" type="checkbox" aria-label="Toggle light/dark theme"></header>
+<header><a class="name" href="./">Praveen Parthasarathy</a><input id="theme" type="checkbox" aria-label="Light theme" title="Toggle light/dark theme"></header>
 
 <div class="box bio"><p>I'm a third-year medical student interested in cardiology, simulation technology, language models, diagnostics, and education.</p></div>
 
-<div class="grid">
-<section class="box blue"><span class="label">Essays</span>
+<section class="box blue section"><h2 class="label">Essays</h2>
 <ul>
 {{essays}}
 </ul></section>
-<section class="box sage"><span class="label">Research</span>
+<section class="box sage section"><h2 class="label">Research</h2>
 <ul>
 <li><a href="https://www.sciencedirect.com/science/article/pii/S193328742600303X">GuideStat</a><small>Journal of Clinical Lipidology, 2026</small></li>
 <li><a href="https://doi.org/10.1016/j.avsg.2026.03.026">Machine Learning Models to Predict AAA Growth and Rupture</a><small>Systematic review and critical appraisal · Annals of Vascular Surgery, 2026</small></li>
-<li><a href="https://scholar.google.com/citations?user=RfXXQFgAAAAJ&hl=en">Google Scholar</a></li>
+<li class="more"><a href="https://scholar.google.com/citations?user=RfXXQFgAAAAJ&hl=en">All publications on Google Scholar</a></li>
 </ul></section>
-</div>
 
-<section class="box rose"><span class="label">Projects</span>
+<section class="box rose section"><h2 class="label">Projects</h2>
 <ul>
 <li><a href="https://corosim.com">CoroSim</a><small>Closed-loop cardiovascular teaching simulator.</small></li>
 <li><a href="https://github.com/sirpravnp/sagittal">Sagittal</a><small>Accurate, labelled 3D anatomy figures for AI agents, built from real reconstructed anatomy.</small></li>
 <li><a href="https://github.com/sirpravnp/DoorNote">Door Note</a><small>Claude skill that plays a standardized patient and grades OSCE practice on any rotation.</small></li>
 <li><a href="https://sirpravnp.github.io/ai-compass/">The AI Compass</a><small>Books, movies, AI builders and companies mapped by how they see human nature and AI, with a quiz to place yourself.</small></li>
 </ul></section>
-</main><script src="theme.js"></script></body></html>
+</main>
+<footer><span>© {{year}} Praveen Parthasarathy</span><nav><a href="https://github.com/sirpravnp">GitHub</a><a href="https://scholar.google.com/citations?user=RfXXQFgAAAAJ&hl=en">Scholar</a></nav></footer>
+<script src="theme.js"></script></body></html>
