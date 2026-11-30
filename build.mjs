@@ -26,12 +26,12 @@ const posts = fs.readdirSync("content/essays").filter((f) => f.endsWith(".md")).
   const { meta, body } = parse(path.join("content/essays", f));
   const slug = f.replace(/\.md$/, "");
   fs.writeFileSync(`dist/essays/${slug}.html`, fill(template, {
-    title: esc(meta.title), summary: esc(meta.summary || ""), date: fmt(meta.date), content: marked.parse(body),
+    title: esc(meta.title), summary: esc(meta.summary || ""), date: fmt(meta.date), content: marked.parse(body).replace("<h2>References</h2>", '<h2 class="refs">References</h2>'),
   }));
   return { slug, ...meta };
 }).sort((a, b) => b.date.localeCompare(a.date));
 
 const items = posts.map((p) =>
   `<li><a href="essays/${p.slug}.html">${esc(p.title)}</a><small>${fmt(p.date)}${p.summary ? " · " + esc(p.summary) : ""}</small></li>`).join("\n");
-fs.writeFileSync("dist/index.html", fill(read("src/index.html"), { essays: items }));
+fs.writeFileSync("dist/index.html", fill(read("src/index.html"), { essays: items, year: new Date().getFullYear() }));
 console.log(`Built ${posts.length} essay(s) into dist/`);
