@@ -1,5 +1,5 @@
 ---
-title: Herman Hesse’s Siddhartha in the Lens of Existentialism: A Syncretic Journey towards the Absurd and Beyond
+title: "Herman Hesse’s Siddhartha in the Lens of Existentialism: A Syncretic Journey towards the Absurd and Beyond"
 date: 2024-05-17
 ---
 

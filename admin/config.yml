@@ -1,0 +1,67 @@
+# Editor for pravpar.com, served at /admin. Saving commits to main, which redeploys the site.
+backend:
+  name: github
+  repo: sirpravnp/pravpar
+  branch: main
+  auth_methods: [token]
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}”"
+    update: "Update {{collection}} “{{slug}}”"
+    delete: "Delete {{collection}} “{{slug}}”"
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+site_url: https://pravpar.com
+display_url: https://pravpar.com
+
+collections:
+  - name: essays
+    label: Essays
+    label_singular: Essay
+    folder: content/essays
+    create: true
+    slug: "{{title}}"
+    sortable_fields: [date, title]
+    summary: "{{title}} · {{date}}"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - name: date
+        label: Date
+        widget: datetime
+        type: date
+        format: YYYY-MM-DD
+        default: "{{now}}"
+      - { name: summary, label: Summary, widget: string, required: false, hint: "One line shown under the title on the home page." }
+      - { name: body, label: Body, widget: markdown, hint: "Add a “References” heading (level 2) to style the list after it as citations." }
+
+  - name: site
+    label: Home page
+    files:
+      - name: home
+        label: Bio, research, projects and links
+        file: content/site.yml
+        fields:
+          - { name: bio, label: Bio, widget: markdown, minimal: true, buttons: [bold, italic, link] }
+          - name: research
+            label: Research
+            label_singular: paper
+            widget: list
+            collapsed: auto
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: url, label: Link, widget: string, required: false }
+              - { name: note, label: Note, widget: string, required: false, hint: "Small italic line under the title." }
+          - name: projects
+            label: Projects
+            label_singular: project
+            widget: list
+            collapsed: auto
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: url, label: Link, widget: string, required: false }
+              - { name: note, label: Note, widget: string, required: false, hint: "Small italic line under the title." }
+          - { name: scholar, label: Google Scholar URL, widget: string, required: false }
+          - { name: github, label: GitHub URL, widget: string, required: false }
