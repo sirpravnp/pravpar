@@ -1,4 +1,7 @@
-bio: I'm a third-year medical student interested in cardiology, simulation technology, language models, diagnostics, and education.
+bio: |-
+  I'm a third year medical student whose research interests lie at the crossroads between cardiology and artificial intelligence, with a specific focus on language models, simulation technology, and education. 
+
+  Outside of research, I spend a lot of time reading about the philosophies driving AI development and am passionate about empowering the medical community to deepen their understandings of technology.
 research:
   - title: GuideStat
     url: https://www.sciencedirect.com/science/article/pii/S193328742600303X
@@ -9,15 +12,15 @@ research:
 projects:
   - title: CoroSim
     url: https://corosim.com
-    note: Closed-loop cardiovascular teaching simulator.
+    note: Closed-loop cardiovascular teaching simulator
   - title: Sagittal
     url: https://github.com/sirpravnp/sagittal
-    note: Accurate, labelled 3D anatomy figures for AI agents, built from real reconstructed anatomy.
+    note: Accurate, labelled 3D anatomy figures for AI agents, built from real reconstructed anatomy
   - title: Door Note
     url: https://github.com/sirpravnp/DoorNote
-    note: Claude skill that plays a standardized patient and grades OSCE practice on any rotation.
+    note: Claude skill that plays a standardized patient and grades OSCE practice for clinical rotations
   - title: The AI Compass
     url: https://sirpravnp.github.io/ai-compass/
-    note: Books, movies, AI builders and companies mapped by how they see human nature and AI, with a quiz to place yourself.
+    note: A tool mapping outlook on AI against individual views on human nature
 scholar: https://scholar.google.com/citations?user=RfXXQFgAAAAJ&hl=en
 github: https://github.com/sirpravnp
