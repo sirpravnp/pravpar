@@ -21,6 +21,11 @@ header{padding-bottom:1.4rem;border-bottom:1px solid var(--fg);margin-bottom:2.2
 .box{border:0;background:none;padding:0;margin:0}
 .hero{display:grid;grid-template-columns:1fr 16.5rem;gap:2rem;align-items:center;margin-bottom:3rem}
 .bio{font-size:1.25rem;line-height:1.6}
+.plate{margin:0}
+.plate figcaption{margin-top:.6rem;font-size:.8rem;line-height:1.4;font-style:italic;color:var(--soft);text-align:center;text-wrap:balance}
+.plate .fig{font-style:normal;font-variant:small-caps;letter-spacing:.08em;color:var(--blue);margin-right:.15em}
+.plate figcaption a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--blue) 45%,transparent);text-underline-offset:2px;transition:color .15s}
+.plate figcaption a:hover{color:var(--blue);text-decoration-color:currentColor}
 .heart{aspect-ratio:720/1000;background:var(--engrave);-webkit-mask:url(assets/heart.webp) center/contain no-repeat;mask:url(assets/heart.webp) center/contain no-repeat}
 .bio p{margin:0}
 .bio p+p{margin-top:1rem}
@@ -69,7 +74,7 @@ article h2.refs~p{font-size:.88rem;line-height:1.5;padding-left:1.5rem;text-inde
   main{padding-top:1.75rem}
   header a.name{font-size:1.1rem;letter-spacing:.16em}
   .hero{grid-template-columns:1fr;gap:1.25rem;margin-bottom:2.25rem}
-  .heart{order:-1;width:58%;margin:0 auto}
+  .plate{order:-1;width:62%;margin:0 auto}
   .bio{font-size:1.12rem}
   .section{grid-template-columns:1fr}
   footer{grid-template-columns:1fr;gap:.6rem}
