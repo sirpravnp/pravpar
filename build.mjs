@@ -18,6 +18,22 @@ function parse(file) {
   return { meta, body: m[2] };
 }
 
+// Give each h2 an id, style the References heading, and build a sidebar table of contents.
+function withToc(html) {
+  const seen = new Set(), heads = [];
+  const content = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner) => {
+    const text = inner.replace(/<[^>]+>/g, "").trim();
+    let id = text.toLowerCase().replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "section", n = 2, base = id;
+    while (seen.has(id)) id = `${base}-${n++}`;
+    seen.add(id); heads.push({ id, text });
+    return `<h2 id="${id}"${text === "References" ? ' class="refs"' : ""}>${inner}</h2>`;
+  });
+  const toc = heads.length > 1
+    ? `<nav class="toc" aria-label="Contents"><div class="toc-label">Contents</div><ol>${heads.map((h) => `<li><a href="#${h.id}">${h.text}</a></li>`).join("")}</ol></nav>`
+    : "";
+  return { content, toc };
+}
+
 fs.rmSync("dist", { recursive: true, force: true });
 fs.mkdirSync("dist/essays", { recursive: true });
 for (const f of ["style.css", "theme.js", "heart.js"]) fs.copyFileSync(f, path.join("dist", f));
@@ -30,7 +46,7 @@ const posts = (fs.existsSync("content/essays") ? fs.readdirSync("content/essays"
   const { meta, body } = parse(path.join("content/essays", f));
   const slug = f.replace(/\.md$/, "");
   fs.writeFileSync(`dist/essays/${slug}.html`, fill(template, {
-    title: esc(meta.title), summary: esc(meta.summary || ""), date: fmt(meta.date), content: marked.parse(body).replace("<h2>References</h2>", '<h2 class="refs">References</h2>'),
+    title: esc(meta.title), summary: esc(meta.summary || ""), date: fmt(meta.date), ...withToc(marked.parse(body)),
   }));
   return { slug, ...meta };
 }).sort((a, b) => b.date.localeCompare(a.date));

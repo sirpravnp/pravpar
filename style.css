@@ -84,3 +84,14 @@ article h2.refs~p{font-size:.88rem;line-height:1.5;padding-left:1.5rem;text-inde
   article p,article li{line-height:1.65;hyphens:auto}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.toc{display:none}
+@media(min-width:1180px){
+.toc{display:block;position:fixed;top:9rem;left:max(1rem,calc(50% - 19rem - 15rem));width:12.5rem;font-size:.85rem;line-height:1.35}
+.toc-label{text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;color:var(--blue);padding-bottom:.6rem;margin-bottom:.8rem;border-bottom:1px solid var(--rule)}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li{margin:0 0 .65rem}
+.toc a{display:block;color:var(--soft);text-decoration:none;padding-left:.8rem;border-left:1px solid var(--rule);transition:color .15s,border-color .15s}
+.toc a:hover,.toc a.on{color:var(--red);border-left-color:var(--red)}
+html{scroll-behavior:smooth}
+article h2[id]{scroll-margin-top:1.5rem}
+}
