@@ -1,7 +1,7 @@
 ---
-title: "From Parrots in White Coats to Compassionate Collaborators"
+title: From Parrots in White Coats to Compassionate Collaborators
 date: 2026-12-16
-summary: "A third-year medical student on how skeptics, optimists and bystanders talk past each other about AI in medicine, and the three barriers that keep them from talking."
+summary: ''
 ---
 
 ## Three Camps, Three Barriers: An Introduction
