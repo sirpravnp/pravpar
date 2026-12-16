@@ -18,7 +18,7 @@ The first are The Skeptics. These are the attendings who stand firmly against AI
 
 The second group is The Optimists. These physicians are hyperaware of AI’s potential. In the midst of a rapidly changing world, they look to a future in which AI stakes its claim in clinical life, looking to shape and adapt to the trajectory of technological development. A shining example is the attending who spends their off hours tinkering on Claude Code, amazed by the potential to build things that would once have required larger budgets and more engineering experience.
 
-The final camp is The Bystanders. These attendings are aware of AI’s potential and its drawbacks, but are inundated by volumes of news, with clinical demands superseding honest attempts to learn about a complex, burgeoning field. Perhaps the largest camp, the bystanders are representative of the general population, overwhelmed by seemingly exponential research development that “outstrips our ability to understand it”.
+The final camp is The Bystanders. These attendings are aware of AI’s potential and its drawbacks, but are inundated by volumes of news, with clinical demands superseding honest attempts to learn about a complex, burgeoning field. Perhaps the largest camp, the bystanders are representative of the general population, overwhelmed by seemingly exponential research development that “outstrips our ability to understand it”.<sup><a href="#ref1">[1]</a></sup>
 
 With debates on AI raging across every aspect of human existence, it's important that discussions on the application of AI in medicine are held openly, with each camp having the potential to learn from the others. Three barriers to discourse prevent such open communication.
 
@@ -33,3 +33,7 @@ The purpose of this paper is to provide an opinion on the future of AI in medici
 ## Notes
 
 1. <span id="fn1"></span>“Non-core” here means fields outside machine learning, AI, computer science and engineering, where frontier methods are developed rather than applied. <a href="#fnref1">↩</a>
+
+## References
+
+1. <span id="ref1"></span>Gilroy, T., creator. *Andor*. Lucasfilm / Disney+, 2022–2025.
