@@ -1,6 +1,6 @@
-:root{--bg:#faf8f3;--fg:#1f1d1a;--soft:#77726a;--rule:#e2ddd2;--red:#9a3b2e;--code:rgba(31,29,26,.07);--sel:#ece3d3}
-:root[data-theme="dark"]{--bg:#141312;--fg:#ece7dd;--soft:#9b958b;--rule:#2f2c28;--red:#dc8f7f;--code:rgba(236,231,221,.08);--sel:#3a302a}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141312;--fg:#ece7dd;--soft:#9b958b;--rule:#2f2c28;--red:#dc8f7f;--code:rgba(236,231,221,.08);--sel:#3a302a}}
+:root{--bg:#eeece6;--fg:#05060a;--soft:#5a5d6e;--rule:#c4c1b9;--red:#b8372e;--code:rgba(5,6,10,.06);--sel:#e3c4bf}
+:root[data-theme="dark"]{--bg:#05060a;--fg:#f4f1ea;--soft:#98a0b8;--rule:#2b2f45;--red:#d4574d;--code:rgba(244,241,234,.08);--sel:#3a1a18}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#05060a;--fg:#f4f1ea;--soft:#98a0b8;--rule:#2b2f45;--red:#d4574d;--code:rgba(244,241,234,.08);--sel:#3a1a18}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 Baskervville,"Baskerville","Libre Baskerville",Georgia,serif;-webkit-font-smoothing:antialiased;transition:background-color .2s,color .2s}
