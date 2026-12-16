@@ -20,7 +20,7 @@ function parse(file) {
 
 fs.rmSync("dist", { recursive: true, force: true });
 fs.mkdirSync("dist/essays", { recursive: true });
-for (const f of ["style.css", "theme.js"]) fs.copyFileSync(f, path.join("dist", f));
+for (const f of ["style.css", "theme.js", "heart.js"]) fs.copyFileSync(f, path.join("dist", f));
 fs.cpSync("assets", "dist/assets", { recursive: true });
 fs.writeFileSync("dist/CNAME", "pravpar.com\n");
 fs.cpSync("admin", "dist/admin", { recursive: true });
