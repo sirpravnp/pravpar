@@ -1,8 +1,10 @@
 ---
-title: "Three Camps, Three Barriers"
+title: "From Parrots in White Coats to Compassionate Collaborators"
 date: 2026-12-16
 summary: "A third-year medical student on how skeptics, optimists and bystanders talk past each other about AI in medicine, and the three barriers that keep them from talking."
 ---
+
+## Three Camps, Three Barriers: An Introduction
 
 Like many things nowadays, my third year of medical school has turned into a live referendum on artificial intelligence. At the beginning of the year, the most common icebreaker question I was getting when joining a new team had been regarding what my specialty of choice will one day be. And now, as I end the year, it’s being leapfrogged by my thoughts on the medical profession’s future in a world where AI demonstrates increasing competence.
 
@@ -22,8 +24,12 @@ With debates on AI raging across every aspect of human existence, it's important
 
 The first is the underlying “black box” nature of artificial intelligence. Though we control our inputs into generative AI, the sophisticated transformations from which outputs arise often go unseen. This middle layer, described as mechanistic interpretability, appears to baffle even experts, with companies like Anthropic dedicating swaths of resources to understanding how models “think”.
 
-The second problem lies in logistics. With advancements being made almost daily, methodological hypermutation complicates the application of AI in “non-core” fields such as medicine. Core advancements in machine learning cause for a “trickle down” effect into medicine, dismantling the stability seen in other aspects of medical research, where innovation is swiftly standardized. Compounding with Problem One, this hypermutation steepens the technological barrier further, demanding deeper clinician understandings of frontier technology for good-faith clinical use.
+The second problem lies in logistics. With advancements being made almost daily, methodological hypermutation complicates the application of AI in “non-core” fields<sup id="fnref1"><a href="#fn1">1</a></sup> such as medicine. Core advancements in machine learning cause for a “trickle down” effect into medicine, dismantling the stability seen in other aspects of medical research, where innovation is swiftly standardized. Compounding with Problem One, this hypermutation steepens the technological barrier further, demanding deeper clinician understandings of frontier technology for good-faith clinical use.
 
 Problem Three transcends beyond physician implementation of AI. As language models develop physician-level competence, questions of liability and ownership arise. Until legal guardrails are devised, formalized applications of AI in clinical medicine are severely handicapped, further heightening the barriers created by Problems One and Two.
 
 The purpose of this paper is to provide an opinion on the future of AI in medicine that aims to address the 3 Barriers to AI in medicine, building a middle ground among the 3 camps of physicians.
+
+## Notes
+
+1. <span id="fn1"></span>“Non-core” here means fields outside machine learning, AI, computer science and engineering, where frontier methods are developed rather than applied. <a href="#fnref1">↩</a>
