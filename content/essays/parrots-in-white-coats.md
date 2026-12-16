@@ -56,7 +56,7 @@ By now, it must be evident that I prefer to organize my thinking in threes:
 2. **Sustainability**: AI systems must be built for long-term use and must utilize resources in a manner that do not compromise populations or communities at large-scale.
 3. **Collaboration**: AI systems must be treated with healthy skepticism, with their output contributing to care, but verifiable.
 
-## Intelligent Design, Stewarding Vibe Medicine, and A New Hope
+## Stewarding Vibe Medicine, Compassionate Collaborators, and A New Hope
 
 Though I have no doubt that one day, AI will be able to outperform clinicians across all domains, we must focus our efforts towards improving synergy with clinicians in the short term. Therefore, collaboration must be our guiding principle in clinical AI development. Standing in the way of our efforts remains one final question.
 
@@ -64,11 +64,11 @@ Though I have no doubt that one day, AI will be able to outperform clinicians ac
 
 Forcing functions remain at the core of our approaches protecting physician cognition. As physicians learn more about the inner machinations of AI, it is my hope that the offloading that plagues “black box” technology will be replaced with collaborative approaches characterized by a healthy balance of respect and adversarialism. Popular clinical applications such as OpenEvidence, boasting language models with access to a wide variety of patient data and medical literature, must be designed in a way that augments, rather than supplants, clinical reasoning, engaging with clinician impressions as a prerequisite to exhibiting their own reasoning.
 
-Another mechanism of promoting collaboration may be found in Tolkien’s _The Lord of the Rings_. Creating one model “to rule them all”, in the short run, will undoubtedly spell ruin for clinicians; therefore, it may be advantageous to build models specific to narrow problems in medicine (i.e., statin intolerance). A handicapped model would demonstrate expert-level brilliance in the problem for which it was designed, but would be severely limited in all non-essential problems. With limitations inherently built into models, we may be able to stave off cognitive offloading among clinicians and trainees.
+Another mechanism of promoting collaboration may be found in Tolkien’s _The Lord of the Rings_. Creating one model “to rule them all”,<sup><a href="#ref8">[8]</a></sup> in the short run, will undoubtedly spell ruin for clinicians; therefore, it may be advantageous to build models specific to narrow problems in medicine (e.g., statin intolerance). A handicapped model would demonstrate expert-level brilliance in the problem for which it was designed, but would be severely limited in all non-essential problems. With limitations inherently built into models, we may be able to stave off cognitive offloading among clinicians and trainees.
 
-In 2025, Andrej Karpathy, a pioneer of LLMs who currently serves on the R&D team at Anthropic, coined a term that would come to characterize all future applications of LLMs in writing code:
+In 2025, Andrej Karpathy, a pioneer of LLMs who currently serves on the pre-training team at Anthropic, coined a term that would come to characterize all future applications of LLMs in writing code:
 
-> “There's a new kind of coding I call ‘vibe coding’, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists.”<sup><a href="#ref8">[8]</a></sup>
+> “There's a new kind of coding I call ‘vibe coding’, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists.”<sup><a href="#ref9">[9]</a></sup>
 
 Vibe coding, as described by Karpathy, represents a form of software engineering where the builder utilizes AI to generate software that is then accepted without a review of its code. We cannot, in good conscience, allow an analogous development in clinical practice. “Vibe medicine”, therefore, represents the dystopian antithesis that our efforts must aim to push us away from.
 
@@ -78,7 +78,7 @@ A future built on collaboration appears to reach a middle ground between the thr
 
 As J.C.R. Licklider wrote in 1960:
 
-> “The hope is that, in not too many years, human brains and computing machines will be coupled together very tightly, and that the resulting partnership will think as no human being has ever thought and process data in a way not approached by the information-handling machines we know today.”<sup><a href="#ref9">[9]</a></sup>
+> “The hope is that, in not too many years, human brains and computing machines will be coupled together very tightly, and that the resulting partnership will think as no human being has ever thought and process data in a way not approached by the information-handling machines we know today.”<sup><a href="#ref10">[10]</a></sup>
 
 ## Notes
 
@@ -96,5 +96,6 @@ As J.C.R. Licklider wrote in 1960:
 5. <span id="ref5"></span>Dahmani, L., & Bohbot, V. D. (2020). Habitual use of GPS negatively impacts spatial memory during self-guided navigation. *Scientific Reports*, 10, 6310. [doi:10.1038/s41598-020-62877-0](https://doi.org/10.1038/s41598-020-62877-0)
 6. <span id="ref6"></span>Qazi, I. A., et al. (2026). Automation bias in large language model-assisted diagnostic reasoning among physicians trained in AI literacy: a randomized clinical trial. *NEJM AI*, 3(5), AIoa2501001. [doi:10.1056/AIoa2501001](https://doi.org/10.1056/AIoa2501001)
 7. <span id="ref7"></span>Patel, D. (Host). (2025, September 26). Richard Sutton – Father of RL thinks LLMs are a dead end [Audio podcast episode]. In *Dwarkesh Podcast*. [dwarkesh.com/p/richard-sutton](https://www.dwarkesh.com/p/richard-sutton)
-8. <span id="ref8"></span>Karpathy, A. [@karpathy]. (2025, February 2). [Post on X introducing “vibe coding”]. X.
-9. <span id="ref9"></span>Licklider, J. C. R. (1960). Man-computer symbiosis. *IRE Transactions on Human Factors in Electronics*, HFE-1(1), 4–11. [doi:10.1109/THFE2.1960.4503259](https://doi.org/10.1109/THFE2.1960.4503259)
+8. <span id="ref8"></span>Tolkien, J. R. R. (1954). *The Fellowship of the Ring*. George Allen & Unwin.
+9. <span id="ref9"></span>Karpathy, A. [@karpathy]. (2025, February 2). “There's a new kind of coding I call ‘vibe coding’…” [Post]. X. [x.com/karpathy/status/1886192184808149383](https://x.com/karpathy/status/1886192184808149383)
+10. <span id="ref10"></span>Licklider, J. C. R. (1960). Man-computer symbiosis. *IRE Transactions on Human Factors in Electronics*, HFE-1(1), 4–11. [doi:10.1109/THFE2.1960.4503259](https://doi.org/10.1109/THFE2.1960.4503259)
