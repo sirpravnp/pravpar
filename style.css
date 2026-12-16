@@ -19,7 +19,7 @@ p,li{text-wrap:pretty}
 /* Home: open layout, thin rules, no boxes */
 header{padding-bottom:1.4rem;border-bottom:1px solid var(--fg);margin-bottom:2.25rem}
 .box{border:0;background:none;padding:0;margin:0}
-.hero{display:grid;grid-template-columns:1fr 15rem;gap:2rem;align-items:center;margin-bottom:3rem}
+.hero{display:grid;grid-template-columns:1fr 16.5rem;gap:2rem;align-items:center;margin-bottom:3rem}
 .bio{font-size:1.25rem;line-height:1.6}
 .heart{aspect-ratio:720/1000;background:var(--engrave);-webkit-mask:url(assets/heart.webp) center/contain no-repeat;mask:url(assets/heart.webp) center/contain no-repeat}
 .bio p{margin:0}
