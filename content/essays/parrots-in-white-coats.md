@@ -4,7 +4,6 @@ date: 2026-12-16
 summary: ''
 plate: parrot.webp
 plate_alt: A black cockatoo from an 1804 engraving, wearing a stethoscope redrawn in stippled dots
-plate_caption: Black cockatoo after T. Milton, 1804 · Wellcome Collection
 ---
 
 ## Three Camps, Three Barriers: An Introduction
@@ -102,3 +101,4 @@ As J.C.R. Licklider wrote in 1960:
 8. <span id="ref8"></span>Tolkien, J. R. R. (1954). *The Fellowship of the Ring*. George Allen & Unwin.
 9. <span id="ref9"></span>Karpathy, A. [@karpathy]. (2025, February 2). “There's a new kind of coding I call ‘vibe coding’…” [Post]. X. [x.com/karpathy/status/1886192184808149383](https://x.com/karpathy/status/1886192184808149383)
 10. <span id="ref10"></span>Licklider, J. C. R. (1960). Man-computer symbiosis. *IRE Transactions on Human Factors in Electronics*, HFE-1(1), 4–11. [doi:10.1109/THFE2.1960.4503259](https://doi.org/10.1109/THFE2.1960.4503259)
+11. <span id="ref11"></span>Milton, T. (engraver), after Edwards, S. (1804). *Seven parrots of the order Psittaciformes* [Line engraving]. Longman & Rees. Wellcome Collection, 40407i. [wellcomecollection.org/works/g2yxtec4](https://wellcomecollection.org/works/g2yxtec4). Frontispiece: the black cockatoo from this plate, with a stethoscope added in stipple.
