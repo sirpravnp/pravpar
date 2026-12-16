@@ -3,7 +3,7 @@ title: From Parrots in White Coats to Compassionate Collaborators
 date: 2026-12-16
 summary: ''
 plate: parrot.webp
-plate_alt: A black cockatoo from an 1804 engraving, wearing a stethoscope redrawn in stippled dots
+plate_alt: A black cockatoo from an 1804 engraving, with a stethoscope in stippled dots looped around its neck
 ---
 
 ## Three Camps, Three Barriers: An Introduction

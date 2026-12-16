@@ -69,7 +69,9 @@ article a{overflow-wrap:anywhere}
 article h2.refs{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);padding-top:1.5rem;border-top:1px solid var(--rule)}
 article h2.refs~p{font-size:.88rem;line-height:1.5;padding-left:1.5rem;text-indent:-1.5rem;margin-bottom:.6rem;overflow-wrap:anywhere;hyphens:manual}
 .plate{margin:0 auto 2.25rem;width:min(21rem,80%)}
-.plate .ink{aspect-ratio:760/789;background:var(--engrave);-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+.plate .ink{aspect-ratio:760/789;background:var(--engrave);-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat;-webkit-mask-image:var(--plate);mask-image:var(--plate)}
+:root[data-theme="dark"] .plate .ink{-webkit-mask-image:var(--plate-dark);mask-image:var(--plate-dark)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .plate .ink{-webkit-mask-image:var(--plate-dark);mask-image:var(--plate-dark)}}
 .plate figcaption{margin-top:.9rem;text-align:center;color:var(--soft);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;line-height:1.6}
 .end{max-width:38rem;margin:3rem auto 0;text-align:center;color:var(--red);letter-spacing:.5em}
 

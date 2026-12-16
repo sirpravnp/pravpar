@@ -35,11 +35,14 @@ function withToc(html) {
 }
 
 // Optional frontispiece: an image from assets/ drawn as a mask in the engraving ink, like the heart.
+// If assets/<name>-dark.<ext> exists, the dark theme uses it instead.
 function plate(meta) {
   if (!meta.plate) return "";
-  const src = `../assets/${esc(String(meta.plate))}`;
+  const name = String(meta.plate), dark = name.replace(/(\.\w+)$/, "-dark$1");
+  const url = (f) => `url(../assets/${esc(f)})`;
+  const vars = `--plate:${url(name)};--plate-dark:${url(fs.existsSync(`assets/${dark}`) ? dark : name)}`;
   const cap = meta.plate_caption ? `<figcaption>${esc(String(meta.plate_caption))}</figcaption>` : "";
-  return `<figure class="plate"><div class="ink" role="img" aria-label="${esc(String(meta.plate_alt || ""))}" style="-webkit-mask-image:url(${src});mask-image:url(${src})"></div>${cap}</figure>`;
+  return `<figure class="plate"><div class="ink" role="img" aria-label="${esc(String(meta.plate_alt || ""))}" style="${vars}"></div>${cap}</figure>`;
 }
 
 fs.rmSync("dist", { recursive: true, force: true });
