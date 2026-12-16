@@ -8,7 +8,7 @@ summary: ''
 
 Like many things nowadays, my third year of medical school has turned into a live referendum on artificial intelligence. At the beginning of the year, the most common icebreaker I got when joining a new service was about what my specialty of choice will one day be. And now, as I end the year, it’s being leapfrogged by my thoughts on the medical profession’s future in a world where AI demonstrates increasing competence.
 
-In a profession where we are taught to ruthlessly observe the human response to life-altering events as results in a natural experiment, my most notable finding has perhaps been a finding that has little to do with patients at all. Throughout this year, I’ve been a fly on a wall, witnessing first-hand how AI, like every formative technology before it, has divided the opinions of the public. 
+In a profession where we are taught to ruthlessly observe the human response to life-altering events as results in a natural experiment, my most notable finding has perhaps been one that has little to do with patients at all. As a fly on the hospital wall, I've witnessed first-hand how AI, like every formative technology before it, has divided the opinions of the public. 
 
 Douglas Adams, author of _The Hitchhiker’s Guide to the Galaxy_ once wrote:
 
