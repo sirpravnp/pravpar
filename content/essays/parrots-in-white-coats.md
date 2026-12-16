@@ -10,7 +10,7 @@ Like many things nowadays, my third year of medical school has turned into a liv
 
 In a profession where we are taught to ruthlessly observe the human response to life-altering events as results in a natural experiment, my most notable finding has perhaps been one that has little to do with patients at all. And as a fly on many hospital walls, I've witnessed first-hand how AI, like every formative technology before it, has divided the opinions of the public. 
 
-Douglas Adams, author of _The Hitchhiker’s Guide to the Galaxy_ once wrote:
+Douglas Adams, author of _The Hitchhiker’s Guide to the Galaxy_, once wrote:
 
 > “I've come up with a set of rules that describe our reactions to technologies: 
 >
