@@ -13,8 +13,11 @@ In a profession where we are taught to ruthlessly observe the human response to 
 Douglas Adams, author of _The Hitchhiker’s Guide to the Galaxy_ once wrote:
 
 > “I've come up with a set of rules that describe our reactions to technologies: 
+>
 > 1\. Anything that is in the world when you’re born is normal and ordinary and is just a natural part of the way the world works. 
+>
 > 2\. Anything that's invented between when you’re fifteen and thirty-five is new and exciting and revolutionary and you can probably get a career in it. 
+>
 > 3\. Anything invented after you're thirty-five is against the natural order of things.”
 
 Adams’ rule posits that age is the primary driver of a populace’s reaction to technology. On a population-level, he’s probably right. Yet, I’ve seen physicians with 40 years of experience navigate modern AI with childlike curiosity, while simultaneously working with junior residents who have yet to utilize a chatbot. I hypothesize that public reactions are fluid, non-monolithic, with a wide variety of identity states predicting the attitudes of an individual towards a given technology. Nevertheless, I believe that we can classify anyone at a given time point into one of three camps, and will attempt to do so with our example of interest.
