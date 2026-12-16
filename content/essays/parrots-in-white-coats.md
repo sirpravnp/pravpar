@@ -48,7 +48,17 @@ Unregulated use of LLMs in the clinical world, therefore, may have deleterious e
 
 The Skeptics aren’t wrong – an over-reliance on AI will undoubtedly create physicians quick to verify their decisions with increasingly powerful black boxes. Yet, The Optimist clinician would be quick to note that an increased access to technology may dramatically increase proficiency with new tools in a world where AI is firmly rooted. Still, we must understand that unbridled access to technology that directly influences human reasoning has the potential to irreversibly permeate physician cognition. Leaving the use of AI wholly to the discretion of individual physicians is a potentially dangerous outcome, as the weight of balancing a technology’s potential for improved patient outcomes and its risk for harm is too great to bear by any one individual.
 
-Therefore, the design of AI-based technology in medicine must diverge from that of its counterparts in other domains. Although many of the advancements in applied generative AI thus far have originated from its application in business and technological tasks, we must acknowledge that the principles guiding development in these fields differ from those of clinical care. To promote optimal design, we must first ask the right questions.
+Therefore, the design of AI-based technology in medicine must diverge from that of its counterparts in other domains. Although many of the advancements in applied generative AI thus far have originated from its application in business and technological tasks, we must acknowledge that the principles guiding development in these fields differ from those of clinical care. To promote optimal design, we must first identify the right principles. 
+
+By now, it must be evident that I prefer to organize my thinking in threes:
+
+1. Privacy: AI systems must fundamentally protect the immutable right of patients to privacy and must be safeguarded from threats
+2. Sustainability: AI systems must be built for long-term use and must utilize resources in a manner that do not compromise populations or communities at large-scale.
+3. Collaboration: AI systems must be treated with healthy skepticism, with their output contributing to care, but verifiable.
+
+
+
+
 
 ## Notes
 
