@@ -34,6 +34,14 @@ function withToc(html) {
   return { content, toc };
 }
 
+// Optional frontispiece: an image from assets/ drawn as a mask in the engraving ink, like the heart.
+function plate(meta) {
+  if (!meta.plate) return "";
+  const src = `../assets/${esc(String(meta.plate))}`;
+  const cap = meta.plate_caption ? `<figcaption>${esc(String(meta.plate_caption))}</figcaption>` : "";
+  return `<figure class="plate"><div class="ink" role="img" aria-label="${esc(String(meta.plate_alt || ""))}" style="-webkit-mask-image:url(${src});mask-image:url(${src})"></div>${cap}</figure>`;
+}
+
 fs.rmSync("dist", { recursive: true, force: true });
 fs.mkdirSync("dist/essays", { recursive: true });
 for (const f of ["style.css", "theme.js", "heart.js"]) fs.copyFileSync(f, path.join("dist", f));
@@ -46,7 +54,7 @@ const posts = (fs.existsSync("content/essays") ? fs.readdirSync("content/essays"
   const { meta, body } = parse(path.join("content/essays", f));
   const slug = f.replace(/\.md$/, "");
   fs.writeFileSync(`dist/essays/${slug}.html`, fill(template, {
-    title: esc(meta.title), summary: esc(meta.summary || ""), date: fmt(meta.date), ...withToc(marked.parse(body)),
+    title: esc(meta.title), summary: esc(meta.summary || ""), date: fmt(meta.date), plate: plate(meta), ...withToc(marked.parse(body)),
   }));
   return { slug, ...meta };
 }).sort((a, b) => b.date.localeCompare(a.date));

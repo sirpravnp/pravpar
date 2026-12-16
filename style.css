@@ -62,12 +62,15 @@ article h1{font-size:2.3rem;line-height:1.15;font-weight:400;margin:0 0 .6rem}
 article .meta{color:var(--soft);font-style:italic;font-size:.95rem;margin-bottom:2.25rem;padding-bottom:1.5rem;border-bottom:1px solid var(--rule)}
 article h2{font-size:1.4rem;font-weight:400;margin:2.5rem 0 .8rem}
 article p,article li{margin-bottom:1.2rem;line-height:1.7}
-article .meta+p::first-letter{float:left;font-size:3.6em;line-height:.85;padding:.08em .1em 0 0;color:var(--red)}
+article .meta+p::first-letter,article .plate+p::first-letter{float:left;font-size:3.6em;line-height:.85;padding:.08em .1em 0 0;color:var(--red)}
 article blockquote{margin:1.5rem 0;padding-left:1.1rem;border-left:1px solid var(--red);font-style:italic}
 article code{font-size:.85em;background:var(--code);padding:.1em .35em}
 article a{overflow-wrap:anywhere}
 article h2.refs{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);padding-top:1.5rem;border-top:1px solid var(--rule)}
 article h2.refs~p{font-size:.88rem;line-height:1.5;padding-left:1.5rem;text-indent:-1.5rem;margin-bottom:.6rem;overflow-wrap:anywhere;hyphens:manual}
+.plate{margin:0 auto 2.25rem;width:min(21rem,80%)}
+.plate .ink{aspect-ratio:760/789;background:var(--engrave);-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+.plate figcaption{margin-top:.9rem;text-align:center;color:var(--soft);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;line-height:1.6}
 .end{max-width:38rem;margin:3rem auto 0;text-align:center;color:var(--red);letter-spacing:.5em}
 
 @media(max-width:600px){

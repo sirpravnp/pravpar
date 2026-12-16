@@ -33,6 +33,9 @@ collections:
         format: YYYY-MM-DD
         default: "{{now}}"
       - { name: summary, label: Summary, widget: string, required: false, hint: "One line shown under the title on the home page." }
+      - { name: plate, label: Frontispiece image, widget: string, required: false, hint: "File name in assets/, e.g. parrot.webp. Drawn in the engraving blue above the essay." }
+      - { name: plate_alt, label: Frontispiece description, widget: string, required: false }
+      - { name: plate_caption, label: Frontispiece caption, widget: string, required: false }
       - { name: body, label: Body, widget: markdown, hint: "Add a “References” heading (level 2) to style the list after it as citations." }
 
   - name: site
