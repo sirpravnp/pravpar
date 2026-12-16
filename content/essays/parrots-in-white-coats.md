@@ -17,7 +17,7 @@ Douglas Adams, author of _The Hitchhiker’s Guide to the Galaxy_ once wrote:
 > 2\. Anything that's invented between when you’re fifteen and thirty-five is new and exciting and revolutionary and you can probably get a career in it. 
 > 3\. Anything invented after you're thirty-five is against the natural order of things.”
 
-Adams’ rule posits that age is the primary driver of a populace’s reaction to technology. On a population-level, he’s probably right. Yet, I’ve seen physicians with 40 years of experience navigate modern AI with childlike curiosity while simultaneously working with junior residents who have yet to utilize a chatbot. I hypothesize that public reactions are fluid, non-monolithic, with a wide variety of identity states predicting the attitudes of an individual towards a given technology. Nevertheless, I believe that we can classify anyone at a given time point into one of three camps, and will attempt to do so with our example of interest.
+Adams’ rule posits that age is the primary driver of a populace’s reaction to technology. On a population-level, he’s probably right. Yet, I’ve seen physicians with 40 years of experience navigate modern AI with childlike curiosity, while simultaneously working with junior residents who have yet to utilize a chatbot. I hypothesize that public reactions are fluid, non-monolithic, with a wide variety of identity states predicting the attitudes of an individual towards a given technology. Nevertheless, I believe that we can classify anyone at a given time point into one of three camps, and will attempt to do so with our example of interest.
 
 The first are The Skeptics. These are the attendings who stand firmly against AI, calling it an intellectual pathogen, a sign of a troubling future. Their belief lies in the fundamental notion that technology cannot replicate human thinking, both in cognition and in empathy. Some are vocal, aiming to convince a generation of medical students increasingly steeped in chatGPT-laden study workflows to return to the ways of the past. Others continue their rebellion privately, quietly accepting an AI-dominated future while refusing to succumb.
 
@@ -38,7 +38,7 @@ The purpose of this paper is to provide an opinion on the future of AI in medici
 ## Notes
 
 1. <span id="fn1"></span>“Non-core” here means fields outside machine learning, AI, computer science and engineering, where frontier methods are developed rather than applied. <a href="#fnref1">↩</a>
-2. <span id="fn2"></span>The line is Karis Nemik’s, from his manifesto in the _Andor_ episode “The Axe Forgets”. He argues that the Empire’s power lies in the pace of its repression, which moves faster than people can take it in. I borrow it as a comparison: like the Empire, AI advances faster than the people living through it can understand it. In both cases the speed of change is itself the barrier to a considered response. <a href="#fnref2">↩</a>
+2. <span id="fn2"></span> Karis Nemik’s line, from his manifesto in the _Andor_ episode “The Axe Forgets”. Nemik argues that imperial power lies in the pace of its repression, moving faster than people can take it in. Similarly, AI advances faster than the people living through it can process, with the speed of change itself becoming the barrier to a considered response. <a href="#fnref2">↩</a>
 
 ## References
 
