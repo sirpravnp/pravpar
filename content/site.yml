@@ -19,7 +19,7 @@ projects:
     note: Accurate, labelled 3D anatomy figures for AI agents, built from real reconstructed anatomy
   - title: Door Note
     url: https://github.com/sirpravnp/DoorNote
-    note: Claude skill that plays a standardized patient and grades OSCE practice for clinical rotations
+    note: Skill that plays a standardized patient and grades OSCE practice for clinical rotations
   - title: The AI Compass
     url: https://sirpravnp.github.io/ai-compass/
     note: A tool mapping outlook on AI against individual views on human nature
