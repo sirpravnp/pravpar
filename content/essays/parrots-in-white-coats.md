@@ -52,13 +52,9 @@ Therefore, the design of AI-based technology in medicine must diverge from that 
 
 By now, it must be evident that I prefer to organize my thinking in threes:
 
-1. Privacy: AI systems must fundamentally protect the immutable right of patients to privacy and must be safeguarded from threats
-2. Sustainability: AI systems must be built for long-term use and must utilize resources in a manner that do not compromise populations or communities at large-scale.
-3. Collaboration: AI systems must be treated with healthy skepticism, with their output contributing to care, but verifiable.
-
-
-
-
+1. **Privacy**: AI systems must fundamentally protect the immutable right of patients to privacy and must be safeguarded from threats
+2. **Sustainability**: AI systems must be built for long-term use and must utilize resources in a manner that do not compromise populations or communities at large-scale.
+3. **Collaboration**: AI systems must be treated with healthy skepticism, with their output contributing to care, but verifiable.
 
 ## Notes
 
