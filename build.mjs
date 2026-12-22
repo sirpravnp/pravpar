@@ -1,6 +1,7 @@
 import { marked } from "marked";
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { parse as yaml } from "yaml";
 
 const read = (f) => fs.readFileSync(f, "utf8");
@@ -52,12 +53,15 @@ fs.cpSync("assets", "dist/assets", { recursive: true });
 fs.writeFileSync("dist/CNAME", "pravpar.com\n");
 fs.cpSync("admin", "dist/admin", { recursive: true });
 
+// Changes with the stylesheet, so browsers never pair a new page with an old cached style.css.
+const cssv = createHash("sha256").update(read("style.css")).digest("hex").slice(0, 8);
+
 const template = read("src/essay.html");
 const posts = (fs.existsSync("content/essays") ? fs.readdirSync("content/essays") : []).filter((f) => f.endsWith(".md")).map((f) => {
   const { meta, body } = parse(path.join("content/essays", f));
   const slug = f.replace(/\.md$/, "");
   fs.writeFileSync(`dist/essays/${slug}.html`, fill(template, {
-    title: esc(meta.title), summary: esc(meta.summary || ""), date: fmt(meta.date), plate: plate(meta), ...withToc(marked.parse(body)),
+    cssv, title: esc(meta.title), summary: esc(meta.summary || ""), date: fmt(meta.date), plate: plate(meta), ...withToc(marked.parse(body)),
   }));
   return { slug, ...meta };
 }).sort((a, b) => b.date.localeCompare(a.date));
@@ -72,6 +76,7 @@ const list = (xs = []) => xs.map((x) => {
 const research = list(site.research) + (site.scholar ? `\n<li class="more"><a href="${esc(site.scholar)}">All publications on Google Scholar</a></li>` : "");
 const links = [["GitHub", site.github], ["Scholar", site.scholar]].filter(([, u]) => u).map(([n, u]) => `<a href="${esc(u)}">${n}</a>`).join("");
 fs.writeFileSync("dist/index.html", fill(read("src/index.html"), {
+  cssv,
   essays: items ? `<section class="box blue section"><h2 class="label">Essays</h2>\n<ul>\n${items}\n</ul></section>` : "", research, projects: list(site.projects), links, bio: marked.parse(site.bio || ""), year: new Date().getFullYear(),
 }));
 console.log(`Built ${posts.length} essay(s) into dist/`);
