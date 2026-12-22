@@ -41,7 +41,7 @@ function plate(meta) {
   const name = String(meta.plate), dark = name.replace(/(\.\w+)$/, "-dark$1");
   const url = (f) => `url(../assets/${esc(f)})`;
   const vars = `--plate:${url(name)};--plate-dark:${url(fs.existsSync(`assets/${dark}`) ? dark : name)}`;
-  const cap = meta.plate_caption ? `<figcaption>${esc(String(meta.plate_caption))}</figcaption>` : "";
+  const cap = meta.plate_caption ? `<figcaption>${marked.parseInline(String(meta.plate_caption))}</figcaption>` : "";
   return `<figure class="plate"><div class="ink" role="img" aria-label="${esc(String(meta.plate_alt || ""))}" style="${vars}"></div>${cap}</figure>`;
 }
 

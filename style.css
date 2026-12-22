@@ -72,7 +72,9 @@ article h2.refs~p{font-size:.88rem;line-height:1.5;padding-left:1.5rem;text-inde
 .plate .ink{aspect-ratio:760/789;background:var(--engrave);-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat;-webkit-mask-image:var(--plate);mask-image:var(--plate)}
 :root[data-theme="dark"] .plate .ink{-webkit-mask-image:var(--plate-dark);mask-image:var(--plate-dark)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .plate .ink{-webkit-mask-image:var(--plate-dark);mask-image:var(--plate-dark)}}
-.plate figcaption{margin-top:.9rem;text-align:center;color:var(--soft);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;line-height:1.6}
+.plate:has(figcaption){width:auto}
+.plate:has(figcaption) .ink{width:min(21rem,80%);margin:0 auto}
+.plate figcaption{max-width:30rem;margin:1.1rem auto 0;text-align:center;text-wrap:pretty;color:var(--soft);font-size:.9rem;line-height:1.55}
 .end{max-width:38rem;margin:3rem auto 0;text-align:center;color:var(--red);letter-spacing:.5em}
 
 @media(max-width:600px){
